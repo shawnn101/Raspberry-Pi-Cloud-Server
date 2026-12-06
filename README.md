@@ -3,9 +3,9 @@
 
 > ## 🚧 Project Status Update
 >
-> **Physical hardware construction is currently on hold while electronic components are being delivered.**
+> **Physical hardware construction is currently on hold.**
 >
-> The memory architecture, component selection, and digital simulations are actively being developed and validated. Once all required components arrive, the project will move into breadboard prototyping, hardware verification, and Raspberry Pi integration.
+> The memory architecture, component selection, and digital simulations are actively being developed and validated. Once all required components arrive, the project will move into breadboard prototyping and Raspberry Pi integration.
 
 ---
 
