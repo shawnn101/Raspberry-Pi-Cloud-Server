@@ -3,7 +3,7 @@
 
 > ## 🚧 Project Status Update
 >
-> **Physical hardware construction is currently on hold.**
+> **Physical hardware construction is currently on hold. Project documentation can be found here: <https://docs.google.com/document/d/1Rh6v3Q6q9p8KFZTBs1CX7MfgR9P-3JD0PX5e42EbvVU/edit?usp=sharing>**
 >
 
 ---
