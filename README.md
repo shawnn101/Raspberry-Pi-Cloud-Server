@@ -138,7 +138,7 @@ The Raspberry Pi will act as the memory controller by:
 - [ ] Route 8-bit data bus
 - [ ] Route LED and indicator connections
 
-### Phase 4 — Final Verification and Manufacturing
+### Phase 4 — Final Verification
 - [ ] Optimize silkscreen and component labels
 - [ ] Complete final Design Rule Check (DRC)
-- [ ] Generate manufacturing files (Gerber and drill files)
+#- [ ] Generate manufacturing files (Gerber and drill files)
