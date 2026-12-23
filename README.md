@@ -141,4 +141,4 @@ The Raspberry Pi will act as the memory controller by:
 ### Phase 4 — Final Verification
 - [ ] Optimize silkscreen and component labels
 - [ ] Complete final Design Rule Check (DRC)
-<! -- [ ] Generate manufacturing files (Gerber and drill files) -- >
+<!-- [ ] Generate manufacturing files (Gerber and drill files)-- >
